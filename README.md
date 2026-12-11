@@ -1,3 +1,3 @@
 # mlops-zoomcamp
 
-AAAA mudei o readme em outra máquina pelo meu vscode local
+AAAA atualizei o readme usando meu vscode mas rodando em outra máquina 
